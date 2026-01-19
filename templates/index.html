@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Race/Ethnicity Predictor</title>
+  </head>
+  <body>
+    <h2>Predict race/ethnicity from test scores</h2>
+
+    <form action="/predict" method="post">
+      <label>Math score:</label>
+      <input type="number" name="math_score" min="0" max="100" required>
+      <br><br>
+
+      <label>Reading score:</label>
+      <input type="number" name="reading_score" min="0" max="100" required>
+      <br><br>
+
+      <label>Writing score:</label>
+      <input type="number" name="writing_score" min="0" max="100" required>
+      <br><br>
+
+      <button type="submit">Predict</button>
+    </form>
+  </body>
+</html>
